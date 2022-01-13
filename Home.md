@@ -6,6 +6,7 @@ Welcome to the Kilic's BCB420 wiki!
 
 
 ## Journal
+* [Template Journal](https://github.com/bcb420-2022/Kilicali_Isildayancan/wiki/home/TemplateJournal)
 1. Account Set Up
 
 ## Insights!
