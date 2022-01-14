@@ -15,7 +15,7 @@ Conclusions about journal entry
 Media, Code, Future directons, cross references, etc.
 
 ## 1. Account Set Up
-### 1.1
+### 1.1 Objective
  Set up the account wiki and repository in GitHub.
 ### 0.2 Estimated duration
  Estimated: ??h
