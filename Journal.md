@@ -5,9 +5,9 @@ State the objective of the journal entry.
 
 - 0.2 Estimated duration
 
-- - Estimated: XXh
-- - Started: DD-MM-YY, 24:00
-- - Finished: DD-MM-YY, 24:00
+Estimated: XXh
+Started: DD-MM-YY, 24:00
+Finished: DD-MM-YY, 24:00
 
 - 0.3 Results and Data
 
@@ -27,9 +27,9 @@ Set up the account wiki and repository in GitHub.
 
 - 1.2 Estimated duration
 
-- - Estimated: ??h
-- - Started: 12-01-22, 18:00
-- - Finished: 14-01-22, 18:00
+Estimated: ??h
+Started: 12-01-22, 18:00
+Finished: 14-01-22, 18:00
 
 - 1.3 Results and Data
 
