@@ -8,7 +8,7 @@ Welcome to the Kilic's BCB420 wiki!
 > kilic.isildayancan@mail.utoronto.ca
 
 ## Journal
-* [Template Journal](https://github.com/bcb420-2022/Kilicali_Isildayancan/wiki/home/TemplateJournal)
+* [Template Journal](https://github.com/bcb420-2022/Kilicali_Isildayancan/wiki/TemplateJournal)
 1. Account Set Up
 
 ## Insights!
