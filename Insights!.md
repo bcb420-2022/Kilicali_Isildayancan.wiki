@@ -1,6 +1,4 @@
-# Insights!
  Things that I learn/see that are particularly interesting to me.
-
 <!-- Template -->
 ## 0. Template insights! Entry
 ### 0.1 Explanation
