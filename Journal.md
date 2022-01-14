@@ -5,11 +5,11 @@ State the objective of the journal entry.
 
 - 0.2 Estimated duration
 
-> Estimated: XXh
+Estimated: XXh
+ 
+Started: DD-MM-YY, 24:00
 
-> Started: DD-MM-YY, 24:00
-
-> Finished: DD-MM-YY, 24:00
+Finished: DD-MM-YY, 24:00
 
 - 0.3 Results and Data
 
