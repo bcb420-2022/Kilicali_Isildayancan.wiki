@@ -10,7 +10,7 @@ Welcome to the Kilic's BCB420 wiki!
 ## Journal
 * [Template Journal Entry](https://github.com/bcb420-2022/Kilicali_Isildayancan/wiki/Journal#0-template-journal)
 1. [Account Set Up](https://github.com/bcb420-2022/Kilicali_Isildayancan/wiki/Journal#1-account-set-up)
-2. [Assignment 2](https://github.com/bcb420-2022/Kilicali_Isildayancan/wiki/Journal#2-assignent-2)
+2. [Assignment 2](https://github.com/bcb420-2022/Kilicali_Isildayancan/wiki/Journal#2-assignent-2-differential-expression)
 
 ## Insights!
 * [Template insights! entry](https://github.com/bcb420-2022/Kilicali_Isildayancan/wiki/Insights!#0-template-insights!-entry)
