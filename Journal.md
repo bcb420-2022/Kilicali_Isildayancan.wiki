@@ -69,6 +69,11 @@ Cleaned up further the normalized data, as noted in the report of assignment 1. 
 - 2.3.2 Linear model fit
 
 To evaluate differential expression of genes, statistical methods are used such as a linear model fit for a RNAseq experiment. The data frame was converted to a matrix and passed through the package limma's lmFit and eBayes methods. Unfortunately, I don't fully understand what's under the hood of these functions, but they provide a p-value to evaluate the significance of the difference in expression of genes. Since I have 3 different treatments (healthy, resistant, and non-resistant), it might be best to split the data frame into 3 data frames: healthy vs. resistant; healthy vs. non-resistant; resistant vs. non-resistant. This would perhaps allow the analysis to be more explicit (and I could be more sure of it since I don't know how these functions work).
+Update: I did all the ones both clustered and separate, and it seems that both the p-value coverage is better, and the heatmap signal looks very strong in all of the cases).
+
+- 2.3.3 Thresholded Gene enrichment analysis
+
+
 
 - 3.4 Conclusions
 
