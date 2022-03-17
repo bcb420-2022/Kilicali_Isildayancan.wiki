@@ -73,11 +73,14 @@ Update: I did all the ones both clustered and separate, and it seems that both t
 
 - 2.3.3 Thresholded Gene enrichment analysis
 
+I tried PANTHR, ENRICHR, and DAVID manually with a set of significantly over-expressed genes. Since all of them produced similar results to each other (and other functionalities of these servers didn't produce any meaningful information (e.g. I hoped that DAVID's PubChem and related database search would produce at least something to do with 5-HT (Serotonin))), I decided to opt out for G:Profiler because the R package was easy to use and it produced very nice interactive Manhattan plots. In the HP (Human Phenotype) part, a lot of neurological disorders came up, but I wasn't exactly sure of the quality of the data so I decided to not include it. Unfortunately, any under-representation assay came up with very little information, and there was no significant results for NRvR condition (both have the disorder, but one is resistant to SSRIs). In the end, ORA didn't produce any new hypothesis, but helped support the authors' and mine, but I am still unsure if this support is nit-picking through the plethora of results/biological processes it produced.
 
 
-- 3.4 Conclusions
+- 2.4 Conclusions
 
-Conclusions about journal entry
+In conclusion, differential gene expression and thresholded ORA could be a great way to form new hypotheses, investigate new ideas and see patterns of difference between samples. Nevertheless, I am skeptical about my gene count (around 2500 significant genes) versus what the authors reported to see (around 300). Maybe they picked a much more stringent approach to see the really significant expressed genes. In the end, they did only use their expression data to confirm the expression levels of receptors that are known to be directly related to Major Depressive Disorder.
+
 
 - 0.5 Extra Material
-Media, Code, Future directons, cross references, etc.
+
+I think the oligomerization idea with glutamate receptors was a neat idea and I wish I could follow up on that somehow.
