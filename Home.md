@@ -7,6 +7,11 @@ Welcome to the Kilic's BCB420 wiki!
 **Contact Information**
 > kilic.isildayancan@mail.utoronto.ca
 
+### [Assignment 2 HTML link](https://github.com/bcb420-2022/Kilicali_Isildayancan/blob/main/assignment2.html)
+
+### [Assignment 2 RMD link](https://github.com/bcb420-2022/Kilicali_Isildayancan/blob/main/A2_kilicali.rmd)
+
+
 ## Journal
 * [Template Journal Entry](https://github.com/bcb420-2022/Kilicali_Isildayancan/wiki/Journal#0-template-journal)
 1. [Account Set Up](https://github.com/bcb420-2022/Kilicali_Isildayancan/wiki/Journal#1-account-set-up)
