@@ -47,18 +47,18 @@ GitHub wiki set, and journal+insights! are ready for future entries.
 
 NA
 
-## 2. Assignment #2, Differential expression
+## 2. Assignment #2 (Differential expression and Thresholded ORA)
 - 2.1 Objective
 
 Conduct differential expression on the normalized GEO dataset
 
 - 2.2 Estimated duration
 
-Estimated: 3-6h
+Estimated: 3-6h for differential, 3-6h for ORA
  
 Started: 14-03-22, 14:00
 
-Finished: DD-MM-YY, 24:00
+Finished: 17-03-22, 19:45
 
 - 2.3 Results and Data
 
