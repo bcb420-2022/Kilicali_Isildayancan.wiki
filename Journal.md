@@ -84,3 +84,35 @@ In conclusion, differential gene expression and thresholded ORA could be a great
 - 0.5 Extra Material
 
 I think the oligomerization idea with glutamate receptors was a neat idea and I wish I could follow up on that somehow.
+
+## 3. Assignment #3 (Gene Set Enrichment Analysis, Cytoscape Visualization)
+- 3.1 Objective
+
+Perform gene set enrichment on a set of differentially expressed genes, and visualize them using the Enrichment Map app in Cytoscape.
+
+- 3.2 Estimated duration
+
+Estimated: 3-6h for GSEA, ??h for Cytoscape
+ 
+Started: 30-03-22, 15:00
+
+Finished: 6-04-22, ????
+
+- 3.3 Results and Data
+
+- 3.3.1 GSVA & EGSEA
+
+Influenced by the questions of the assignment (what method did you use for non-thresholded GSEA?), I was prompted to try something other than the standalone application GSEA. EGSEA failed to load into R, and GSVA turned out to be impossible to understand from their documentation. The main problem was that I didn't know the content and the format of the data they wanted, and when I got something working with the main algorithm function, I did not know the meaning and format of the output and how I'd feed that into Cytoscape. Nevertheless, I learned how GMT was required, and what the GSEA algorithm mainly did with the differentially expressed genes and the gene set file. Basically, GMT is kind of like a dictionary of lists, and each key corresponds to a "gene set" (pathway, biological process, some phenotype, etc.) and the list value is the genes that are associated with that gene set. I still don't understand the ES score calculation and the random walk thing, but I can imagine that the score highlights how represented that gene set is given the differentially expressed genes. All in all, I opted out for simple GSEA, which was incredibly user-friendly (after GSVA, relatively).
+
+- 3.3.2 Cytoscape; Enrichment Map
+
+The output from the GSEA was carried on to analysis by Cytoscape. Cytoscape functionality is also accessible by R through RCy3, or the REST API that is built in the application. Unfortunately, this seems very time-consuming for a case-by-case analysis like we did in our projects. Nevertheless, if used frequently, the automation option seems like a good way to process a lot of data beforehand to cut down significantly on the effort that would be spent in manual analysis/annotation. From the Cytoscape interface, Enrichment Map developed by Bader Lab (by Professor Isserlin's team) was smooth in using the data directly from GSEA output. All of my analysis was carried out through manual annotation since the original paper that published the RNA-seq data focused on the SSRI-induced calcium hyper-activity in treatment resistant depression (TRD). Of note, the IPSCs that were initially grafted from patients probably had a lot of cancer/stemness related genes differentially regulated, and this presents a big false positive in the data. Because of this, I did not include any metabolic or replication/cancer related pathways in the network. This is both due to the cells being derived from IPSCs, and also from MDD patients not having any published statistics on having more or less cancer inclination overall.
+
+- 3.3.3 Signature Gene set Post-analysis
+
+For the post-analysis, I decided to use drugs that are commonly prescribed to treat depression. Of personal interest (I will not go into detail here, but sortly: I do not condone the banning of substances that have become taboo because of miss-use and abuse -- also from enlightening talks with a UofT colleague that works in a neurology laboratory on neurotransmitter receptors and mental health disorders), I included ketamine and esketamine (active biological metabolite) in the analysis due to its significance and recently discovered benefits. Interestingly, escitalopram and citalopram did not pass the significance test (along with various other classes of antidepressants), but I included them to have a reference point. From seeing the drug interactions in the network on the gene sets, I hypothesize that depression might be in essence similar to cancer, where the end phenotype is classifiable as a disorder (although this is not sufficiently quantitative, and controversial even in the literature) but the contributors are so different that "averaging and seeing a signal" is not feasible. Another hypothesis is that the treatments that offer remission in depressive episodes do so by alleviating some other critical factor in the brain, and not interact with the underlying cause. This opinion stems from the fact that a lot of antidepressants act on different pathways, but can produce the same remission. It is important to note that the pharmacologic/psychiatric industry puts the threshold at 50% reduction in symptoms for antidepressants, which personally seems there is an underlying "as best as we can do with with our understanding of symptoms and the disease" statement under that low threshold.
+
+
+- 3.4 Conclusions
+
+In conclusion, the network analysis supported the authors experiments conducted on resistant and remittant phenotypes of neural cells derived from patient IPSCs. The enriched gene set network for SSRI-resistant (NR) had gene sets that correlated to higher synaptic response, especially connected to a theme network with calcium-related synaptic activity. This aligns well with the phenotype that was seen in the experiments conducted by the authors. Additionally, most of the well-known and common antidepressants (TCAs, SSRIs, MAOIs, Benzodiazepines, and Augmentors (atypical antidepressants)) had a lot of common and distinct pathway interactions with various gene sets in the all three of the networks (HvR, HvNR, NRvR).
